@@ -1,0 +1,7 @@
+{
+  "name": "TaijiFlow AI Chatbot",
+  "description": "A real-time voice conversational AI specializing in Tai Chi philosophy and Chen Style Silk Reeling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
